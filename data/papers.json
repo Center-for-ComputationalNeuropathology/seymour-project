@@ -1,6 +1,12 @@
 {
-  "generated": "2026-11-29T13:30:45Z",
+  "generated": "2026-11-30T13:30:44Z",
   "days": [
+    {
+      "date": "2026-11-30",
+      "papersFrom": "November 29, 2026",
+      "total": 0,
+      "papers": []
+    },
     {
       "date": "2026-11-29",
       "papersFrom": "November 28, 2026",
