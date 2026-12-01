@@ -1,6 +1,83 @@
 {
-  "generated": "2026-11-30T13:30:44Z",
+  "generated": "2026-12-01T13:30:49Z",
   "days": [
+    {
+      "date": "2026-12-01",
+      "papersFrom": "November 30, 2026",
+      "total": 7,
+      "papers": [
+        {
+          "title": "Identifying novel estrogenic mitochondrial targets in hypothalamic proopiomelanocortin neurons by chemoproteomics.",
+          "authors": "Jian Qiu, Martha A Bosch, Mya S Wolfe, Ksenija Korac, Stefano Rizzo et al. (18 authors)",
+          "source": null,
+          "tags": [
+            "eLife"
+          ],
+          "summary": "Loss of estrogens at menopause is linked to impaired brain metabolism and increased risk of Alzheimer's disease (AD). However, estrogen replacement therapies are limited due to the deleterious effe...",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43109334/"
+        },
+        {
+          "title": "Case-enriched rare variants in Alzheimer's disease show higher predicted regulatory impact.",
+          "authors": "Taeho Jo, Li-San Wang, Li Shen, Paul M Thompson, Yunlong Liu et al. (7 authors)",
+          "source": null,
+          "tags": [
+            "Cell reports"
+          ],
+          "summary": "Rare variants contribute to Alzheimer's disease (AD) risk, but their regulatory impact remains unresolved. Using AlphaGenome, a sequence-to-function deep learning model, we predicted regulatory eff...",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43109555/"
+        },
+        {
+          "title": "Bridging the gap between dementia risk factors and interventions.",
+          "authors": "Hedley C A Emsley, Sachin Mathur, Joanna M Wardlaw",
+          "source": null,
+          "tags": [
+            "The Lancet. Neurology"
+          ],
+          "summary": "",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43051175/"
+        },
+        {
+          "title": "Safety and efficacy of daily oral edaravone (FNP122) in patients with amyotrophic lateral sclerosis (ADORE): a multicentre, double-blind, phase 3, randomised controlled trial.",
+          "authors": "Ruben P A van Eijk, Mónica Povedano, Philip Van Damme, Adriano Chiò, Christopher J McDermott et al. (12 authors)",
+          "source": null,
+          "tags": [
+            "The Lancet. Neurology"
+          ],
+          "summary": "Oxidative stress, resulting from excessive production of reactive oxygen species, is implicated in the pathogenesis of amyotrophic lateral sclerosis. Edaravone is a free-radical scavenger that has ...",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43051186/"
+        },
+        {
+          "title": "Rethinking recruitment to clinical trials in Alzheimer's disease.",
+          "authors": "The Lancet Neurology",
+          "source": null,
+          "tags": [
+            "The Lancet. Neurology"
+          ],
+          "summary": "",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43051169/"
+        },
+        {
+          "title": "GBA1 Parkinson's disease: peculiarities in Asia and India.",
+          "authors": "Yi Wen Tay, Tzi Shin Toh, Azlina Ahmad-Annuar, Ai Huey Tan, Shen-Yang Lim",
+          "source": null,
+          "tags": [
+            "The Lancet. Neurology"
+          ],
+          "summary": "",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43051177/"
+        },
+        {
+          "title": "Degenerative cervical myelopathy: early detection and the potential for preventing disability.",
+          "authors": "Carl M Zipser, Markus Hupp, Gergely David, Jan Valošek, Najmeh Kheram et al. (21 authors)",
+          "source": null,
+          "tags": [
+            "The Lancet. Neurology"
+          ],
+          "summary": "Degenerative cervical myelopathy (DCM), the most common non-traumatic spinal cord injury, is a prevalent, progressive, and highly disabling neurological disease, causing heterogeneous impairment ra...",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/42869062/"
+        }
+      ]
+    },
     {
       "date": "2026-11-30",
       "papersFrom": "November 29, 2026",
