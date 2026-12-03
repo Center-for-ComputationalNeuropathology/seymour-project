@@ -1,6 +1,163 @@
 {
-  "generated": "2026-12-02T13:30:49Z",
+  "generated": "2026-12-03T13:30:53Z",
   "days": [
+    {
+      "date": "2026-12-03",
+      "papersFrom": "December 02, 2026",
+      "total": 15,
+      "papers": [
+        {
+          "title": "Reconceiving infantile spinal muscular atrophy: a disease of neurodevelopment and neurodegeneration.",
+          "authors": "Giovanni Baranello, Joely Mynott, Charlotte J Sumner, Thomas H Gillingwater",
+          "source": null,
+          "tags": [
+            "Brain : a journal of neurology"
+          ],
+          "summary": "Spinal muscular atrophy is historically considered a degenerative disease selectively involving alpha motor neurons that begins early in life. Advances in treatment have revealed previously obscure...",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43121208/"
+        },
+        {
+          "title": "Real-world characterization of amyloid-related imaging abnormalities in lecanemab treatment.",
+          "authors": "Neguine Rezaii, John R Dickson, Jeremy N Ford, Yingnan He, Yuta Katsumi et al. (46 authors)",
+          "source": null,
+          "tags": [
+            "Brain : a journal of neurology"
+          ],
+          "summary": "The benefits of amyloid-β monoclonal antibodies for Alzheimer's disease are tempered by the risk of amyloid-related imaging abnormalities (ARIA). Detailed real-world characterization of ARIA, inclu...",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43123214/"
+        },
+        {
+          "title": "Chromosome-scale genome assembly and annotation of",
+          "authors": "Jeffrey H Chiu, Nathan R Zemke, Xiaomeng Gao, B Maximiliano Garduño, Bing Yang et al. (16 authors)",
+          "source": null,
+          "tags": [
+            "Genome research"
+          ],
+          "summary": "High-quality reference genomes are essential for comparative and functional genomics yet remain unavailable for many emerging model organisms. Here, we report OctDeg2.0, a chromosome-scale genome a...",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/42933985/"
+        },
+        {
+          "title": "CXCL14 orchestrates astrocyte-microglia cross-talk to promote amyloid plaque clearance in Alzheimer's disease.",
+          "authors": "Joseph A Pathoulas, John Zhou, Shaoming Sang, Akihiro Ishii, Neeraj Singh et al. (7 authors)",
+          "source": null,
+          "tags": [
+            "Science advances"
+          ],
+          "summary": "Amyloid-β (Aβ) deposition and neuroinflammation are typical pathological features in Alzheimer's disease (AD), with microglia playing a critical role in restricting plaque formation. However, the e...",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43124189/"
+        },
+        {
+          "title": "Super-resolved spatial transcriptomics reveals early hippocampal RNA localization changes in a mouse model of Alzheimer's disease.",
+          "authors": "Yaara Karasik, Hadar Eger Ronsky, Tal Goldberg, Yeela Seri Huri, Nofar Schottlender et al. (17 authors)",
+          "source": null,
+          "tags": [
+            "Cell reports"
+          ],
+          "summary": "Cell-type-specific changes in gene expression and RNA localization are hallmarks of Alzheimer's disease (AD) and other neurodegenerative disorders, yet spatial dysregulation in early disease stages...",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43123672/"
+        },
+        {
+          "title": "Prion strain evolution across a species barrier viewed at molecular scale.",
+          "authors": "Adam Wenborn, Szymon W Manka, Jacqueline M Linehan, Susan Joiner, Tamsin Nazari et al. (14 authors)",
+          "source": null,
+          "tags": [
+            "Nature"
+          ],
+          "summary": "Mammalian prions cause transmissible neurodegenerative diseases, exist as distinct biological strains and can pass between species",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43127044/"
+        },
+        {
+          "title": "Dopamine reward transients calibrate movement timing via next-trial updates.",
+          "authors": "Allison E Hamilos, Isabella C Wijsman, Qinxin Ding, Pichamon Assawaphadungsit, Zeynep Ozcan et al. (9 authors)",
+          "source": null,
+          "tags": [
+            "Nature"
+          ],
+          "summary": "Dopamine neurons have seemingly distinct roles in reinforcement",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43127041/"
+        },
+        {
+          "title": "Rethinking recruitment to clinical trials in Alzheimer's disease.",
+          "authors": "The Lancet Neurology",
+          "source": null,
+          "tags": [
+            "The Lancet. Neurology"
+          ],
+          "summary": "",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43051169/"
+        },
+        {
+          "title": "Degenerative cervical myelopathy: early detection and the potential for preventing disability.",
+          "authors": "Carl M Zipser, Markus Hupp, Gergely David, Jan Valošek, Najmeh Kheram et al. (21 authors)",
+          "source": null,
+          "tags": [
+            "The Lancet. Neurology"
+          ],
+          "summary": "Degenerative cervical myelopathy (DCM), the most common non-traumatic spinal cord injury, is a prevalent, progressive, and highly disabling neurological disease, causing heterogeneous impairment ra...",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/42869062/"
+        },
+        {
+          "title": "GBA1 Parkinson's disease: peculiarities in Asia and India.",
+          "authors": "Asha Kishore, Jakob Admard, Saeideh Khoadee, Manas Chacko, Manu Sharma",
+          "source": null,
+          "tags": [
+            "The Lancet. Neurology"
+          ],
+          "summary": "",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43051179/"
+        },
+        {
+          "title": "Bridging the gap between dementia risk factors and interventions.",
+          "authors": "Katrin Seeher, Primrose Nyamayaro, Laura Garcia Diaz, Simone Salemme, Sebastian Köhler et al. (7 authors)",
+          "source": null,
+          "tags": [
+            "The Lancet. Neurology"
+          ],
+          "summary": "",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43051174/"
+        },
+        {
+          "title": "Astrocytes regulate axonal mitochondrial transport deficits in C9ORF72 amyotrophic lateral sclerosis motor neurons.",
+          "authors": "Maria Stavrou, Áine Bríd Heffernan, Roderick N Carter, Owen Dando, Zoeb Jiwaji et al. (16 authors)",
+          "source": null,
+          "tags": [
+            "Nature neuroscience"
+          ],
+          "summary": "Disrupted axonal transport and astrocyte dysfunction are implicated in amyotrophic lateral sclerosis (ALS). Here we show these processes are linked-human-induced pluripotent stem-cell-derived astro...",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/42844425/"
+        },
+        {
+          "title": "An aging-sensitive secreted phospholipase confers neuroprotection and cognitive resilience.",
+          "authors": "Cinzia Vicidomini, Travis D Goode, Ruilin Yu, Iyanah Mehta, Kathleen M McAvoy et al. (24 authors)",
+          "source": null,
+          "tags": [
+            "Nature neuroscience"
+          ],
+          "summary": "Cognitive reserve theory posits that compensatory mechanisms during aging stave off cognitive decline and lower risk for Alzheimer's disease. Here, in a screen for hippocampal dentate granule cell ...",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/42881225/"
+        },
+        {
+          "title": "Safety and efficacy of daily oral edaravone (FNP122) in patients with amyotrophic lateral sclerosis (ADORE): a multicentre, double-blind, phase 3, randomised controlled trial.",
+          "authors": "Ruben P A van Eijk, Mónica Povedano, Philip Van Damme, Adriano Chiò, Christopher J McDermott et al. (12 authors)",
+          "source": null,
+          "tags": [
+            "The Lancet. Neurology"
+          ],
+          "summary": "Oxidative stress, resulting from excessive production of reactive oxygen species, is implicated in the pathogenesis of amyotrophic lateral sclerosis. Edaravone is a free-radical scavenger that has ...",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43051186/"
+        },
+        {
+          "title": "Predicting falls and near falls with wearable IMU and ECG in parkinson",
+          "authors": "Muqing Jian, Wenbo Ding, Xusheng Zhu, Nahid Olfati, Fahimeh Akhoundi et al. (9 authors)",
+          "source": "arXiv",
+          "tags": [
+            "cs.LG"
+          ],
+          "summary": "Falls are a major cause of injury in people with Parkinson disease(PwP), yet nowadays wearable systems mostly detect falls when they happen or estimate long-term risk of falls in Parkinson. This br...",
+          "url": "https://arxiv.org/abs/2612.03135v1"
+        }
+      ]
+    },
     {
       "date": "2026-12-02",
       "papersFrom": "December 01, 2026",
