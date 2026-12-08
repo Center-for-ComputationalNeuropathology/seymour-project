@@ -1,6 +1,43 @@
 {
-  "generated": "2026-12-07T20:57:50Z",
+  "generated": "2026-12-08T13:30:38Z",
   "days": [
+    {
+      "date": "2026-12-08",
+      "papersFrom": "December 07, 2026",
+      "total": 3,
+      "papers": [
+        {
+          "title": "Primary cilia in motor neuron diseases: amyotrophic lateral sclerosis and spinal muscular atrophy.",
+          "authors": "Stefania Corti, Linda Ottoboni, Giulia Magni, Federica Rizzo, Francesca Sironi et al. (10 authors)",
+          "source": null,
+          "tags": [
+            "Brain : a journal of neurology"
+          ],
+          "summary": "Primary cilia are antenna-shaped, microtubule-built sensory projections that operate as critical signalling platforms throughout embryonic development and the maintenance of adult tissues. Pathogen...",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43150867/"
+        },
+        {
+          "title": "Engineered T cells extensively populate the healthy brain via calibrated signaling.",
+          "authors": "William H Xie, Mina Negahban, Sanemnur Goktas, Xinlan Wen, William A Nyberg et al. (31 authors)",
+          "source": null,
+          "tags": [
+            "Cell"
+          ],
+          "summary": "Long considered immune-privileged, the central nervous system (CNS) restricts T cell accumulation through mechanisms that remain incompletely understood. Here, we show that T cell scarcity in the b...",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43148565/"
+        },
+        {
+          "title": "Inducing CAG contractions using a slipped-DNA binding small molecule is disease modifying in a mouse model of Huntington's disease.",
+          "authors": "Terence Gall-Duncan, Sangyoon Y Ko, Isabelle K Quick, Kristie Feng, Mahreen Khan et al. (29 authors)",
+          "source": null,
+          "tags": [
+            "Nature genetics"
+          ],
+          "summary": "Huntington's disease (HD) is caused by inherited CAG-repeat expansions in HTT that continue expanding somatically in the brain, hastening disease onset, progression and severity. Therapeutically di...",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43149787/"
+        }
+      ]
+    },
     {
       "date": "2026-12-07",
       "papersFrom": "December 06, 2026",
