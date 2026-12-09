@@ -1,6 +1,303 @@
 {
-  "generated": "2026-12-08T13:30:38Z",
+  "generated": "2026-12-09T13:30:50Z",
   "days": [
+    {
+      "date": "2026-12-09",
+      "papersFrom": "December 08, 2026",
+      "total": 29,
+      "papers": [
+        {
+          "title": "Fifty years of the cholinergic hypothesis: David Bowen's legacy in Alzheimer's disease.",
+          "authors": "Alan M Palmer, Paul T Francis, Neil R Sims",
+          "source": null,
+          "tags": [
+            "Brain : a journal of neurology"
+          ],
+          "summary": "",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/42554993/"
+        },
+        {
+          "title": "Icerguastat in bulbar-onset amyotrophic lateral sclerosis: an exploratory phase 2 study of safety and biomarkers.",
+          "authors": "Sharam Attarian, Emilien Bernard, Philippe Corcia, Claire Boutoleau-Bretonnière, Jessica Mandrioli et al. (27 authors)",
+          "source": null,
+          "tags": [
+            "Brain : a journal of neurology"
+          ],
+          "summary": "Treatment combining Riluzole and IFB-088 in bulbar Amyotrophic Lateral Sclerosis ((TRIALS); NCT05508074) was an international randomized, double-blind, placebo-controlled phase 2 study in patients ...",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43152665/"
+        },
+        {
+          "title": "Reconciling cryptic relatedness to drive gene discovery in amyotrophic lateral sclerosis/frontotemporal dementia.",
+          "authors": "Ramita D Karra, Karri Kaivola",
+          "source": null,
+          "tags": [
+            "Brain : a journal of neurology"
+          ],
+          "summary": "This scientific commentary refers to ‘Identity-by-descent to resolve reduced penetrance and advance gene discovery in neurodegenerative disease’, by Henden",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43021426/"
+        },
+        {
+          "title": "Frequency-specific and spatiotemporal dynamics of β-γ phase-amplitude coupling in Parkinson's disease.",
+          "authors": "Philipp A Loehrer, Sahar Yassine, Immo Weber, Valentin Sanner, Shenghong He et al. (12 authors)",
+          "source": null,
+          "tags": [
+            "Brain : a journal of neurology"
+          ],
+          "summary": "Cross-frequency coupling has been proposed to facilitate neural information transfer across spatial and temporal scales. Phase-amplitude coupling (PAC), a type of cross-frequency coupling in which ...",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/41920885/"
+        },
+        {
+          "title": "Interpreting early default mode network dysfunction across the Alzheimer's disease spectrum.",
+          "authors": "Forough Sodaei, Laust Vind Knudsen",
+          "source": null,
+          "tags": [
+            "Brain : a journal of neurology"
+          ],
+          "summary": "",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/42500977/"
+        },
+        {
+          "title": "HDAC6 regulates BACE1 stability and NLRP3 inflammasome activation in Alzheimer's disease.",
+          "authors": "Jeongmi Lee, Yongeun Cho, Bo Youn Choi, Hark Kyun Kim, Yeongyeong Lee et al. (18 authors)",
+          "source": null,
+          "tags": [
+            "Brain : a journal of neurology"
+          ],
+          "summary": "Alzheimer's disease (AD) is marked by amyloid-β (Aβ) accumulation, tau pathology and neuroinflammation. The β-site amyloid precursor protein cleaving enzyme 1 (BACE1) is a key driver of Aβ producti...",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/41789727/"
+        },
+        {
+          "title": "Default mode network failure across the Alzheimer's disease spectrum.",
+          "authors": "Nick Corriveau-Lecavalier, Ellen Dicks, Peter R Martin, Heather J Wiste, Jeffrey L Gunter et al. (18 authors)",
+          "source": null,
+          "tags": [
+            "Brain : a journal of neurology"
+          ],
+          "summary": "Alzheimer's disease (AD) emerges from multi-scale interactions between molecular pathology and disruptions in large-scale brain network dynamics. Understanding how these processes co-evolve and rel...",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/42019008/"
+        },
+        {
+          "title": "Advancing prevention in amyotrophic lateral sclerosis and frontotemporal dementia.",
+          "authors": "Alexander G Thompson",
+          "source": null,
+          "tags": [
+            "Brain : a journal of neurology"
+          ],
+          "summary": "",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43153290/"
+        },
+        {
+          "title": "Longitudinal trajectories of divergent cortical tau patterns in preclinical Alzheimer's disease.",
+          "authors": "Christina B Young, Jintao Sheng, Joseph R Winer, Karly Cody, Isha Sai et al. (10 authors)",
+          "source": null,
+          "tags": [
+            "Brain : a journal of neurology"
+          ],
+          "summary": "Approximately 10% of clinically unimpaired individuals with abnormal amyloid (A+; preclinical Alzheimer's disease) have 'divergent' cortical tau pathology (A+TCortical+), defined as greater than ex...",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/41885175/"
+        },
+        {
+          "title": "Nerve growth factor metabolic dysfunction in Down's syndrome brains.",
+          "authors": "M Florencia Iulita, Sonia Do Carmo, Alison K Ower, Ashley M Fortress, Lisi Flores Aguilar et al. (11 authors)",
+          "source": null,
+          "tags": [
+            "Brain : a journal of neurology"
+          ],
+          "summary": "Basal forebrain cholinergic neurons play a key role in cognition. This neuronal system is highly dependent on nerve growth factor (NGF) for its synaptic integrity and the phenotypic maintenance of ...",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/42841319/"
+        },
+        {
+          "title": "Comparative transcriptomics reveal molecular convergence and divergence in parkinsonian disorders.",
+          "authors": "Synne Geithus, Irene H Flønes, Guido Alves, Ole-Bjørn Tysnes, Wilma D J van de Berg et al. (8 authors)",
+          "source": null,
+          "tags": [
+            "Brain : a journal of neurology"
+          ],
+          "summary": "Neurodegenerative parkinsonisms are phenotypically diverse disorders including Parkinson's disease, dementia with Lewy bodies, multiple system atrophy, progressive supranuclear palsy and corticobas...",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/42052893/"
+        },
+        {
+          "title": "Conceptualizing cognition and behaviour across amyotrophic lateral sclerosis and frontotemporal dementia.",
+          "authors": "Michael Benatar, Edward D Huey, Chiadi U Onyike, Caroline McHutchison, Maria Carmela Tartaglia et al. (18 authors)",
+          "source": null,
+          "tags": [
+            "Brain : a journal of neurology"
+          ],
+          "summary": "Cognitive and behavioural dysfunction in frontotemporal dementia (FTD) evolves along a clinical continuum from a clinically silent stage of disease, through a prodromal period, often referred to as...",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/42720086/"
+        },
+        {
+          "title": "Alzheimer's disease in the computational era: from a deterministic disease to a multifaceted disorder.",
+          "authors": "Meitar Benbaji, Barak Raveh, Lana Bassal, Uri Elias, Lidor Gazit et al. (8 authors)",
+          "source": null,
+          "tags": [
+            "Brain : a journal of neurology"
+          ],
+          "summary": "The definition of Alzheimer's disease (AD) keeps changing over the years, which is critical for studying it, understanding it and developing treatments. Here, we initially review the different defi...",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/42530031/"
+        },
+        {
+          "title": "Neuropathological correlates of age and sex differences in 18F-flortaucipir PET.",
+          "authors": "Emma M Coomans, Ruben Smith, Daria Pawlik, Kevin Oliveira Hauer, Sebastian Palmqvist et al. (18 authors)",
+          "source": null,
+          "tags": [
+            "Brain : a journal of neurology"
+          ],
+          "summary": "Among amyloid-positive individuals with symptomatic Alzheimer's disease, older age and male sex have been associated with a lower prevalence of Tau-PET-positivity. Whether Tau-PET-negative older an...",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/42010343/"
+        },
+        {
+          "title": "From network observation to network intervention in Alzheimer's disease.",
+          "authors": "Giacomo Koch, Alessandro Martorana, Emiliano Santarnecchi",
+          "source": null,
+          "tags": [
+            "Brain : a journal of neurology"
+          ],
+          "summary": "",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/42802939/"
+        },
+        {
+          "title": "The diagnostic biomarker problem in amyotrophic lateral sclerosis.",
+          "authors": "Michael Benatar, Joanne Wuu, Martin R Turner, Eric A Macklin",
+          "source": null,
+          "tags": [
+            "Brain : a journal of neurology"
+          ],
+          "summary": "In the effort to reduce the long diagnostic delay in amyotrophic lateral sclerosis, an often overlooked problem derives from confusion around the concept of diagnostic biomarkers and the type of da...",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/42736600/"
+        },
+        {
+          "title": "Reply: Interpreting early default mode network dysfunction across the Alzheimer's disease spectrum.",
+          "authors": "David T Jones, Nick Corriveau-Lecavalier",
+          "source": null,
+          "tags": [
+            "Brain : a journal of neurology"
+          ],
+          "summary": "",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/42500978/"
+        },
+        {
+          "title": "Machine learning model based on plasma proteomics for the identification of Parkinson's disease.",
+          "authors": "Boluwatife Adewale, Ruth Chia, Ruin Moaddel, Natalie Landeck, Memoona Rasheed et al. (37 authors)",
+          "source": null,
+          "tags": [
+            "Brain : a journal of neurology"
+          ],
+          "summary": "Developing reliable biomarkers capable of differentiating Parkinson's disease from other neurological conditions is crucial for both patient care and research. In this study, we leveraged recent ad...",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/42015416/"
+        },
+        {
+          "title": "Primary cilia in motor neuron diseases: amyotrophic lateral sclerosis and spinal muscular atrophy.",
+          "authors": "Stefania Corti, Linda Ottoboni, Giulia Magni, Federica Rizzo, Francesca Sironi et al. (10 authors)",
+          "source": null,
+          "tags": [
+            "Brain : a journal of neurology"
+          ],
+          "summary": "Primary cilia are antenna-shaped, microtubule-built sensory projections that operate as critical signalling platforms throughout embryonic development and the maintenance of adult tissues. Pathogen...",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43150867/"
+        },
+        {
+          "title": "Sex-specific genetic drivers of memory, executive functioning and language in older adults.",
+          "authors": "Jaclyn M Eissman, Alexandra N Regelson, Skylar Walters, Derek B Archer, Alaina Durant et al. (45 authors)",
+          "source": null,
+          "tags": [
+            "Brain : a journal of neurology"
+          ],
+          "summary": "We previously published a sex-specific genetic analysis of memory performance, a strong endophenotype of Alzheimer's disease, whereby we identified numerous sex-specific genetic loci, candidate gen...",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/41989867/"
+        },
+        {
+          "title": "Progress towards a biotypic biomarker profile for amyotrophic lateral sclerosis-frontotemporal spectrum disorders.",
+          "authors": "Michael J Strong, Neil Donison, Ammar Al-Chalabi, Bradley Boeve, Elizabeth C Finger et al. (19 authors)",
+          "source": null,
+          "tags": [
+            "Brain : a journal of neurology"
+          ],
+          "summary": "Determining the optimal timing of disease-modifying therapies for neurodegenerative disorders will necessitate identification of when the underlying pathobiological process becomes active, well in ...",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/42698276/"
+        },
+        {
+          "title": "Identity-by-descent to resolve reduced penetrance and advance gene discovery in neurodegenerative disease.",
+          "authors": "Lyndal Henden, Sandrine Chan Moi Fat, Andrew Smith, Isabel Li, Thomas J Nicholas et al. (41 authors)",
+          "source": null,
+          "tags": [
+            "Brain : a journal of neurology"
+          ],
+          "summary": "Advances in sequencing technologies have transformed human genetics and accelerated disease gene discovery. Yet a causal mutation remains to be identified for many families with an inherited diseas...",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/42789481/"
+        },
+        {
+          "title": "When biomarkers become disease: limitations of plasma biomarkers in Alzheimer's disease.",
+          "authors": "Matyas Sykora, Robert Rusina, Radoslav Matěj",
+          "source": null,
+          "tags": [
+            "Brain communications"
+          ],
+          "summary": "",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43151526/"
+        },
+        {
+          "title": "Repeat-containing intron expression links R-loops to disease progression in amyotrophic lateral sclerosis.",
+          "authors": "Koustav Pal, Giulia Tyzack, Marija Petrić Howe, Nereida Abad-Yang, Marco Di Antonio et al. (7 authors)",
+          "source": null,
+          "tags": [
+            "Nature neuroscience"
+          ],
+          "summary": "Microsatellite repeat expansion is an established cause of neurodegenerative disease, yet the role of repeat sequences embedded within introns remains unclear. Here we identify repeat-containing in...",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43155131/"
+        },
+        {
+          "title": "Engineered T cells extensively populate the healthy brain via calibrated signaling.",
+          "authors": "William H Xie, Mina Negahban, Sanemnur Goktas, Xinlan Wen, William A Nyberg et al. (31 authors)",
+          "source": null,
+          "tags": [
+            "Cell"
+          ],
+          "summary": "Long considered immune-privileged, the central nervous system (CNS) restricts T cell accumulation through mechanisms that remain incompletely understood. Here, we show that T cell scarcity in the b...",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43148565/"
+        },
+        {
+          "title": "Inducing CAG contractions using a slipped-DNA binding small molecule is disease modifying in a mouse model of Huntington's disease.",
+          "authors": "Terence Gall-Duncan, Sangyoon Y Ko, Isabelle K Quick, Kristie Feng, Mahreen Khan et al. (29 authors)",
+          "source": null,
+          "tags": [
+            "Nature genetics"
+          ],
+          "summary": "Huntington's disease (HD) is caused by inherited CAG-repeat expansions in HTT that continue expanding somatically in the brain, hastening disease onset, progression and severity. Therapeutically di...",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43149787/"
+        },
+        {
+          "title": "Towards More Robust Representations for Low-Resource Clinical Diagnosis: Parkinson's Disease Detection as a Test Case",
+          "authors": "Mhd Adnan Albani, Riad Sonbol",
+          "source": "arXiv",
+          "tags": [
+            "cs.CV"
+          ],
+          "summary": "Several clinical machine learning applications suffer from limited labeled data for various reasons, including privacy issues, costly expert labeling, and high inter-subject variability. These cond...",
+          "url": "https://arxiv.org/abs/2612.13023v1"
+        },
+        {
+          "title": "NeuroLens: An Evidence-Grounded, Self-Updating Retrieval-Augmented Generation Workbench for Parkinson's Disease Literature",
+          "authors": "Harshit Kumar, Saptarshi Bej",
+          "source": "arXiv",
+          "tags": [
+            "cs.AI"
+          ],
+          "summary": "The Parkinson's disease (PD) literature is growing faster than any single researcher can read: PubMed indexes more than 150,000 PD publications since 2000, and close to 11,000 appeared in 2025 alon...",
+          "url": "https://arxiv.org/abs/2612.12791v1"
+        },
+        {
+          "title": "Learning Expert Rating Distributions for Parkinson's Disease Motor Assessment",
+          "authors": "Isha Chakraborty, Kushal Vyas, Yutong Taneff, Abdullah Yasir Yilmaz, Guha Balakrishnan et al. (7 authors)",
+          "source": "arXiv",
+          "tags": [
+            "cs.CV"
+          ],
+          "summary": "Clinical assessment of Parkinson's Disease (PD), the fastest-growing neurological disorder worldwide, relies on visual evaluation of patients performing standardized MDS-UPDRS-III motor tasks. Howe...",
+          "url": "https://arxiv.org/abs/2612.12501v1"
+        }
+      ]
+    },
     {
       "date": "2026-12-08",
       "papersFrom": "December 07, 2026",
