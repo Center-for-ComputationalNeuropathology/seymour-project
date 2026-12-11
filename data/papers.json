@@ -1,6 +1,113 @@
 {
-  "generated": "2026-12-10T13:30:25Z",
+  "generated": "2026-12-11T13:30:28Z",
   "days": [
+    {
+      "date": "2026-12-11",
+      "papersFrom": "December 10, 2026",
+      "total": 10,
+      "papers": [
+        {
+          "title": "The implications of a real lifespan perspective on dementia.",
+          "authors": "Kristine B Walhovd, Anders M Fjell",
+          "source": null,
+          "tags": [
+            "Brain : a journal of neurology"
+          ],
+          "summary": "",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43168419/"
+        },
+        {
+          "title": "In vivo discordant change in microglial activation and mitochondrial activity in ageing and Alzheimer's disease.",
+          "authors": "Tatsuhiro Terada, Joseph Therriault, Min Su Kang, Tharick A Pascoal, Firoza Lussier et al. (21 authors)",
+          "source": null,
+          "tags": [
+            "Brain : a journal of neurology"
+          ],
+          "summary": "Neuroinflammation contributes to the neurodegenerative process in Alzheimer's disease (AD), accompanied by misfolded proteins and mitochondrial dysfunction. However, the in vivo relationship betwee...",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43162427/"
+        },
+        {
+          "title": "Brain Age Gap of the Non-stroke Hemisphere as a Marker of Brain Reserve and its Impact on Motor Recovery.",
+          "authors": "Raphael B Takyi, Jeanette Plantin, Sylvain Charron, Marc A Maier, Jean-Claude Baron et al. (9 authors)",
+          "source": null,
+          "tags": [
+            "Annals of neurology"
+          ],
+          "summary": "The objectives of this study were to investigate whether brain age gap (BAG) estimated from the non-lesioned hemisphere may serve as a proxy for pre-stroke brain reserve. Given increased susceptibi...",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43158242/"
+        },
+        {
+          "title": "Age-Dependent Penetrance of TARDBP P.G376D in a Multigenerational Family with Amyotrophic Lateral Sclerosis.",
+          "authors": "Paola Ruffo, Maurizio Grassano, Rossella Spataro, Andrea Calvo, Adriano Chiò et al. (6 authors)",
+          "source": null,
+          "tags": [
+            "Annals of neurology"
+          ],
+          "summary": "Age-specific penetrance estimates for TARDBP p.G376D, an amyotrophic lateral sclerosis-causing mutation, are lacking. We applied Kaplan-Meier survival analysis to 30 genotyped carriers from a large...",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43158303/"
+        },
+        {
+          "title": "CCL20/CCR6-mediated brain recruitment of gut-derived Th17 cells contribute to heart failure-associated cognitive impairment.",
+          "authors": "Lv Zhou, Zhitian Wang, Na Zhao, Yanjuan Wang, Kejun Liu et al. (10 authors)",
+          "source": null,
+          "tags": [
+            "Cell reports"
+          ],
+          "summary": "Heart failure (HF) is frequently complicated by cognitive impairment, yet the underlying mechanisms remain unclear. Here, we investigate this using a mouse model of HF, fecal microbiota transplanta...",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43165424/"
+        },
+        {
+          "title": "Decoupling the molecular origins of epilepsy and cognitive dysfunction in mTORC1-mediated disease.",
+          "authors": "James T Okoh, Jacqunae L Mays, Dasol Han, Emily Brumley, Jin Park et al. (24 authors)",
+          "source": null,
+          "tags": [
+            "Science (New York, N.Y.)"
+          ],
+          "summary": "mTORopathies are neurological disorders caused by hyperactivation of mechanistic target of rapamycin complex 1 (mTORC1), leading to drug-resistant epilepsy and cognitive impairment. Loss-of-functio...",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43165656/"
+        },
+        {
+          "title": "Turning spatial omics networks into patient-level predictions.",
+          "authors": "Francesco Monticolo, Jian Shu",
+          "source": null,
+          "tags": [
+            "Cell genomics"
+          ],
+          "summary": "Spatial omics identifies molecular patterns within intact tissues, but translating these patterns into patient-level, clinical predictions remains difficult. Liu et al.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43160170/"
+        },
+        {
+          "title": "FGF induces reversible oligodendrocyte disease states and myelin damage.",
+          "authors": "Maya K Weigel, Madeline H Cooper, Mattia Zaghi, Caldwell M Bridges, Jayakrishnan Gopakumar et al. (23 authors)",
+          "source": null,
+          "tags": [
+            "Nature"
+          ],
+          "summary": "Myelin-forming oligodendrocytes ensure rapid, energy-efficient signal conduction in the central nervous system, and their dysfunction is linked to neuroinflammatory and neurodegenerative disorders,...",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43161485/"
+        },
+        {
+          "title": "Age-dependent cGAS-STING activation impairs microglial amyloid clearance.",
+          "authors": "Seoyeon Lee, Nathan R Zemke, Steven F Grieco, Xiaoxiao Lin, Carlos J Rodriguez-Ortiz et al. (34 authors)",
+          "source": null,
+          "tags": [
+            "Nature"
+          ],
+          "summary": "Ageing is the strongest risk factor for Alzheimer's disease",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43161474/"
+        },
+        {
+          "title": "Population-scale integration of spatial omics networks for clinical prediction and biological discovery by SPIN.",
+          "authors": "Tong Liu, Euiseong Ko, Yiwen Yang, Haowen Wu, Thatchayut Unjitwattana et al. (9 authors)",
+          "source": null,
+          "tags": [
+            "Cell genomics"
+          ],
+          "summary": "Spatial omics enables the integration of high-dimensional molecular organization with clinical outcomes, yet incorporating spatial single-cell information into predictive models at the population s...",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43020055/"
+        }
+      ]
+    },
     {
       "date": "2026-12-10",
       "papersFrom": "December 09, 2026",
