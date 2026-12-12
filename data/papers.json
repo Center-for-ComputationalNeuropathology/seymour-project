@@ -1,6 +1,73 @@
 {
-  "generated": "2026-12-11T13:30:28Z",
+  "generated": "2026-12-12T13:31:54Z",
   "days": [
+    {
+      "date": "2026-12-12",
+      "papersFrom": "December 11, 2026",
+      "total": 6,
+      "papers": [
+        {
+          "title": "The implications of a real lifespan perspective on dementia.",
+          "authors": "Kristine B Walhovd, Anders M Fjell",
+          "source": null,
+          "tags": [
+            "Brain : a journal of neurology"
+          ],
+          "summary": "",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43168419/"
+        },
+        {
+          "title": "In vivo discordant change in microglial activation and mitochondrial activity in ageing and Alzheimer's disease.",
+          "authors": "Tatsuhiro Terada, Joseph Therriault, Min Su Kang, Tharick A Pascoal, Firoza Lussier et al. (21 authors)",
+          "source": null,
+          "tags": [
+            "Brain : a journal of neurology"
+          ],
+          "summary": "Neuroinflammation contributes to the neurodegenerative process in Alzheimer's disease (AD), accompanied by misfolded proteins and mitochondrial dysfunction. However, the in vivo relationship betwee...",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43162427/"
+        },
+        {
+          "title": "Single-cell atlas of basal and learning-induced transcriptional dynamics underlying hippocampal aging and memory decline.",
+          "authors": "Alexandros G Kokkosis, Kun Xiong, Yu Bai, Dominic Vergata, Stephen Porter et al. (9 authors)",
+          "source": null,
+          "tags": [
+            "Science advances"
+          ],
+          "summary": "Age-related memory loss is a major public health concern, yet the molecular mechanisms linking learning-dependent transcription, cellular vulnerability, and cognitive impairment remain incompletely...",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43171487/"
+        },
+        {
+          "title": "Phosphoproteome modifications and cortical circuit dysfunction are linked to the early-stage progression of alpha-synuclein aggregation.",
+          "authors": "Sayan Dutta, Jennifer A Hensel, Alicia N Scott, Rodrigo Mohallem, Leigh-Ana M Rossitto et al. (17 authors)",
+          "source": null,
+          "tags": [
+            "Nature communications"
+          ],
+          "summary": "Cortical dysfunction is increasingly recognized as a major contributor to non-motor symptoms of Parkinson's disease (PD) and related synucleinopathies. Although preclinical PD models show functiona...",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43173206/"
+        },
+        {
+          "title": "CCL20/CCR6-mediated brain recruitment of gut-derived Th17 cells contribute to heart failure-associated cognitive impairment.",
+          "authors": "Lv Zhou, Zhitian Wang, Na Zhao, Yanjuan Wang, Kejun Liu et al. (10 authors)",
+          "source": null,
+          "tags": [
+            "Cell reports"
+          ],
+          "summary": "Heart failure (HF) is frequently complicated by cognitive impairment, yet the underlying mechanisms remain unclear. Here, we investigate this using a mouse model of HF, fecal microbiota transplanta...",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43165424/"
+        },
+        {
+          "title": "Decoupling the molecular origins of epilepsy and cognitive dysfunction in mTORC1-mediated disease.",
+          "authors": "James T Okoh, Jacqunae L Mays, Dasol Han, Emily Brumley, Jin Park et al. (24 authors)",
+          "source": null,
+          "tags": [
+            "Science (New York, N.Y.)"
+          ],
+          "summary": "mTORopathies are neurological disorders caused by hyperactivation of mechanistic target of rapamycin complex 1 (mTORC1), leading to drug-resistant epilepsy and cognitive impairment. Loss-of-functio...",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43165656/"
+        }
+      ]
+    },
     {
       "date": "2026-12-11",
       "papersFrom": "December 10, 2026",
