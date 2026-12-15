@@ -1,6 +1,64 @@
 {
-  "generated": "2026-12-14T13:30:36Z",
+  "generated": "2026-12-15T13:30:39Z",
   "days": [
+    {
+      "date": "2026-12-15",
+      "papersFrom": "December 14, 2026",
+      "total": 5,
+      "papers": [
+        {
+          "title": "Association of melatonin use with phenoconversion in isolated REM sleep behaviour disorder.",
+          "authors": "Jing Wang, Bei Huang, Yuhua Yang, Li Zhou, Ningning Li et al. (17 authors)",
+          "source": null,
+          "tags": [
+            "Brain : a journal of neurology"
+          ],
+          "summary": "Isolated REM sleep behaviour disorder (iRBD) is a well-established prodromal state of α-synucleinopathy, notably Parkinson's disease (PD) and dementia with Lewy bodies (DLB), carrying a substantial...",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43188737/"
+        },
+        {
+          "title": "LARGE-PD genome-wide association study and admixture mapping identify new loci in Parkinson's disease.",
+          "authors": "Thiago P Leal, Felipe Duarte-Zambrano, Emily Waldo, Miguel Inca-Martinez, Janvi Ramchandra et al. (66 authors)",
+          "source": null,
+          "tags": [
+            "Brain : a journal of neurology"
+          ],
+          "summary": "The Latin American Research Consortium on the Genetics of Parkinson's Disease (LARGE-PD) is a multicentre collaboration aimed at understanding the genetic architecture of Parkinson's disease (PD) i...",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43186250/"
+        },
+        {
+          "title": "Microvascular pathology of proteotoxic endothelial signature characterizes progressive supranuclear palsy.",
+          "authors": "Seojin Lee, Xia Han, Satoshi Tanakawa, Takeru Kuwabara, Koji Yoshida et al. (16 authors)",
+          "source": null,
+          "tags": [
+            "Brain : a journal of neurology"
+          ],
+          "summary": "Cerebrovascular pathology is increasingly implicated in neurodegenerative diseases, yet its pathomechanistic contribution remains poorly defined. Building on prior evidence of dysregulated iron and...",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43181420/"
+        },
+        {
+          "title": "A multi-regional single-cell transcriptomic atlas of Parkinson's disease.",
+          "authors": "Tereza Clarence, Nicolas Y Masse, Christian Porras, Xuan Cao, Prashant N M et al. (17 authors)",
+          "source": null,
+          "tags": [
+            "Nature genetics"
+          ],
+          "summary": "Parkinson's disease is a progressive neurodegenerative disorder that affects multiple brain regions and cell types, but how molecular changes unfold across disease stages remains unclear. Here we p...",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43187732/"
+        },
+        {
+          "title": "Auditing Scanner Effects in Multimodal MRI-Based Cognitive Prediction in Parkinson's Disease",
+          "authors": "Jagan Mohan Reddy Dwarampudi, Karthik Reddy Mettu, Md Mostafijur Rahman, Tania Banerjee",
+          "source": "arXiv",
+          "tags": [
+            "cs.LG",
+            "cs.CV"
+          ],
+          "summary": "We investigated whether structural MRI improves estimates of baseline cognitive performance beyond clinical measures in Parkinson's disease, where differences in acquisition and patient populations...",
+          "url": "https://arxiv.org/abs/2612.21332v1"
+        }
+      ]
+    },
     {
       "date": "2026-12-14",
       "papersFrom": "December 13, 2026",
