@@ -1,6 +1,103 @@
 {
-  "generated": "2026-12-16T13:30:40Z",
+  "generated": "2026-12-17T13:30:43Z",
   "days": [
+    {
+      "date": "2026-12-17",
+      "papersFrom": "December 16, 2026",
+      "total": 9,
+      "papers": [
+        {
+          "title": "Multimodal semantic knowledge of emotion concepts in frontotemporal dementia.",
+          "authors": "Maxime Montembeault, Valentina Borghesani, Zachary A Miller, Maria Luisa Mandelli, Janhavi Pillai et al. (20 authors)",
+          "source": null,
+          "tags": [
+            "Brain : a journal of neurology"
+          ],
+          "summary": "Recent work has delineated the semantic behavioral variant of frontotemporal dementia (sbvFTD; or right temporal variant of FTD, which is thought to preferentially impair semantic knowledge for emo...",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43194706/"
+        },
+        {
+          "title": "Cerebral Amyloid Angiopathy, Stroke, and Subsequent Risk of Incident Dementia.",
+          "authors": "Samuel S Bruce, Cenai Zhang, Ava L Liberman, Alexander E Merkler, Babak B Navi et al. (14 authors)",
+          "source": null,
+          "tags": [
+            "Annals of neurology"
+          ],
+          "summary": "Population-level data on the risk of incident dementia after clinical diagnosis of cerebral amyloid angiopathy (CAA) are limited, and the contribution of stroke to dementia risk in CAA is not well ...",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43196154/"
+        },
+        {
+          "title": "Nicotinamide rescues lipid and glycosylation defects in DHDDS-related myoclonus epilepsy and ataxia.",
+          "authors": "Irena J J Muffels, Kristin A Kantautas, Georgia MacDonald, Kishore Garapati, Raghavendra R Pasupuleti et al. (17 authors)",
+          "source": null,
+          "tags": [
+            "Brain : a journal of neurology"
+          ],
+          "summary": "Mono-allelic dehydrodolichyl diphosphate synthase (DHDDS) variants are associated with myoclonus, ataxia, developmental delay and seizures, with limited therapeutic options available. We generated ...",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43191904/"
+        },
+        {
+          "title": "Association of melatonin use with phenoconversion in isolated REM sleep behaviour disorder.",
+          "authors": "Jing Wang, Bei Huang, Yuhua Yang, Li Zhou, Ningning Li et al. (17 authors)",
+          "source": null,
+          "tags": [
+            "Brain : a journal of neurology"
+          ],
+          "summary": "Isolated REM sleep behaviour disorder (iRBD) is a well-established prodromal state of α-synucleinopathy, notably Parkinson's disease (PD) and dementia with Lewy bodies (DLB), carrying a substantial...",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43188737/"
+        },
+        {
+          "title": "Cell-type-resolved ligand-receptor connectome of the human brain and its disruption in Alzheimer's disease.",
+          "authors": "Veronika Pak, Joon Hwan Hong, Erick J Canales-Rodriguez, Christopher J Steele, Yasser Aleman-Gomez et al. (9 authors)",
+          "source": null,
+          "tags": [
+            "Science advances"
+          ],
+          "summary": "Connectomics has revealed fundamental principles of brain organization, yet how cellular and molecular signaling relates to large-scale brain networks remains poorly understood. Here, we introduce ...",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43197847/"
+        },
+        {
+          "title": "Endogenous cell competition kills pathogenic de novo mutant cells but declines under pH stress.",
+          "authors": "Yuki Akieda, Hikari Ukawa, Natsuki Watanabe, Tohru Ishitani",
+          "source": null,
+          "tags": [
+            "Nature communications"
+          ],
+          "summary": "Although endogenous cell competition safeguards embryonic development by eliminating unfit cells, the intrinsic origins of unfitness remain unclear. Here, zebrafish whole-genome sequencing and imag...",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43199454/"
+        },
+        {
+          "title": "Functional brain network organization supports cognitive reserve in Alzheimer's disease.",
+          "authors": "Ziwei Zhang, Micaela Y Chan, Roy J Massett, Ezra Winter-Nelson, Karin L Meeker et al. (6 authors)",
+          "source": null,
+          "tags": [
+            "Nature communications"
+          ],
+          "summary": "Alzheimer's disease (AD) is defined by the presence of amyloid-β plaques and tau neurofibrillary tangles, yet some individuals remain cognitively intact despite substantial pathological burden. Thi...",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43199456/"
+        },
+        {
+          "title": "TDP-43 toxic gain of function links ALS, FTD and Alzheimer's disease via mis-splicing.",
+          "authors": "Welmoed van Zuiden, Thea Meimoun, Chen Bar, Aviad Siany, Bar Abarbanel et al. (38 authors)",
+          "source": null,
+          "tags": [
+            "Nature"
+          ],
+          "summary": "TDP-43 proteinopathy is a hallmark of amyotrophic lateral sclerosis (ALS) and frontotemporal dementia (FTD)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43199574/"
+        },
+        {
+          "title": "Genetic and functional analysis of unproductive splicing using LeafCutter2.",
+          "authors": "Carlos F Buen Abad Najar, Ru Feng, Chao Dai, Benjamin Fair, Quinn Hauck et al. (16 authors)",
+          "source": null,
+          "tags": [
+            "Nature genetics"
+          ],
+          "summary": "Alternative splicing commonly generates unproductive mRNA transcripts that harbor premature termination codons, leading to their degradation by nonsense-mediated decay (NMD). These events reduce ov...",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43193650/"
+        }
+      ]
+    },
     {
       "date": "2026-12-16",
       "papersFrom": "December 15, 2026",
