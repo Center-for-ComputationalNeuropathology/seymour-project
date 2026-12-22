@@ -1,6 +1,73 @@
 {
-  "generated": "2026-12-21T13:30:40Z",
+  "generated": "2026-12-22T13:30:42Z",
   "days": [
+    {
+      "date": "2026-12-22",
+      "papersFrom": "December 21, 2026",
+      "total": 6,
+      "papers": [
+        {
+          "title": "The PI3K/AKT signalling bridge between immunodeficiency and neurodegeneration.",
+          "authors": "Ayse Yesbek Kaymaz, Christopher Grunseich",
+          "source": null,
+          "tags": [
+            "Brain : a journal of neurology"
+          ],
+          "summary": "",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43219156/"
+        },
+        {
+          "title": "A call for a mechanistic-neutral nomenclature replacing 'neuromelanin-sensitive' imaging.",
+          "authors": "Heidi I L Jacobs, Dorothea Hämmerer, Mara Mather, Benedikt A Poser, James B Rowe",
+          "source": null,
+          "tags": [
+            "Brain : a journal of neurology"
+          ],
+          "summary": "",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43220092/"
+        },
+        {
+          "title": "A network target for verbal episodic memory dysfunction derived from brain lesions and stimulation sites.",
+          "authors": "Calvin W Howard, Savir Madan, Arun Garimella, Frederic Schaper, Isaiah Kletenik et al. (38 authors)",
+          "source": null,
+          "tags": [
+            "Nature communications"
+          ],
+          "summary": "Therapeutic brain stimulation holds promise in treating episodic memory dysfunction, but recent clinical trials have produced heterogenous results. Uncertainty in the neuroanatomical target may con...",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43223975/"
+        },
+        {
+          "title": "Author Correction: Resistance to autosomal dominant Alzheimer's disease in an APOE3 Christchurch homozygote: a case report.",
+          "authors": "Joseph F Arboleda-Velasquez, Francisco Lopera, Michael O'Hare, Santiago Delgado-Tirado, Claudia Marino et al. (44 authors)",
+          "source": null,
+          "tags": [
+            "Nature medicine"
+          ],
+          "summary": "",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43224044/"
+        },
+        {
+          "title": "Enhanced legumain activity links progranulin deficiency to TDP-43 pathology in frontotemporal lobar degeneration.",
+          "authors": "Maria-Teresa Mühlhofer, Sophie Robinson, Marvin Reich, Katrin Buschmann, Eline Wauters et al. (27 authors)",
+          "source": null,
+          "tags": [
+            "Nature communications"
+          ],
+          "summary": "Loss-of-function mutations in the GRN gene locus are a major cause of frontotemporal lobar degeneration (FTLD) with TDP-43-positive inclusions. Progranulin (PGRN) loss leads to lysosomal dysfunctio...",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43223945/"
+        },
+        {
+          "title": "Alzheimer's Disease Detection from Resting-State fMRI via Individualized Geometric Source Separation and Quantum Spatiotemporal Learning",
+          "authors": "Chia-Hsiang Lin, Shih-Min Hsu, Ya-Ning Chang, for the Alzheimer's Disease Neuroimaging Initiative",
+          "source": "arXiv",
+          "tags": [
+            "eess.IV"
+          ],
+          "summary": "Timely detection of Alzheimer's disease (AD) can support earlier treatment evaluation. Resting-state functional magnetic resonance imaging (rs-fMRI) reveals how activity in distant brain regions fl...",
+          "url": "https://arxiv.org/abs/2612.33872v1"
+        }
+      ]
+    },
     {
       "date": "2026-12-21",
       "papersFrom": "December 20, 2026",
