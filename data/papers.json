@@ -1,6 +1,93 @@
 {
-  "generated": "2026-12-22T13:30:42Z",
+  "generated": "2026-12-23T13:30:43Z",
   "days": [
+    {
+      "date": "2026-12-23",
+      "papersFrom": "December 22, 2026",
+      "total": 8,
+      "papers": [
+        {
+          "title": "The PI3K/AKT signalling bridge between immunodeficiency and neurodegeneration.",
+          "authors": "Ayse Yesbek Kaymaz, Christopher Grunseich",
+          "source": null,
+          "tags": [
+            "Brain : a journal of neurology"
+          ],
+          "summary": "",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43219156/"
+        },
+        {
+          "title": "A call for a mechanistic-neutral nomenclature replacing 'neuromelanin-sensitive' imaging.",
+          "authors": "Heidi I L Jacobs, Dorothea Hämmerer, Mara Mather, Benedikt A Poser, James B Rowe",
+          "source": null,
+          "tags": [
+            "Brain : a journal of neurology"
+          ],
+          "summary": "",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43220092/"
+        },
+        {
+          "title": "A network target for verbal episodic memory dysfunction derived from brain lesions and stimulation sites.",
+          "authors": "Calvin W Howard, Savir Madan, Arun Garimella, Frederic Schaper, Isaiah Kletenik et al. (38 authors)",
+          "source": null,
+          "tags": [
+            "Nature communications"
+          ],
+          "summary": "Therapeutic brain stimulation holds promise in treating episodic memory dysfunction, but recent clinical trials have produced heterogenous results. Uncertainty in the neuroanatomical target may con...",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43223975/"
+        },
+        {
+          "title": "Multi-proteomics of α-synuclein, Vps35, and Lrrk2 and CRISPR survival screens identify Stxbp1 as a modifier of dopamine neuron vulnerability.",
+          "authors": "Daichi Shonai, Julie Kent, Arinze Okafor, Yudong Gao, Edwin Bustamante et al. (12 authors)",
+          "source": null,
+          "tags": [
+            "Cell reports"
+          ],
+          "summary": "Substantia nigra dopamine neurons degenerate selectively in Parkinson's disease (PD), and distinct familial mutations converge on this vulnerable population. However, whether PD-linked mutations re...",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43227083/"
+        },
+        {
+          "title": "Author Correction: Resistance to autosomal dominant Alzheimer's disease in an APOE3 Christchurch homozygote: a case report.",
+          "authors": "Joseph F Arboleda-Velasquez, Francisco Lopera, Michael O'Hare, Santiago Delgado-Tirado, Claudia Marino et al. (44 authors)",
+          "source": null,
+          "tags": [
+            "Nature medicine"
+          ],
+          "summary": "",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43224044/"
+        },
+        {
+          "title": "Enhanced legumain activity links progranulin deficiency to TDP-43 pathology in frontotemporal lobar degeneration.",
+          "authors": "Maria-Teresa Mühlhofer, Sophie Robinson, Marvin Reich, Katrin Buschmann, Eline Wauters et al. (27 authors)",
+          "source": null,
+          "tags": [
+            "Nature communications"
+          ],
+          "summary": "Loss-of-function mutations in the GRN gene locus are a major cause of frontotemporal lobar degeneration (FTLD) with TDP-43-positive inclusions. Progranulin (PGRN) loss leads to lysosomal dysfunctio...",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43223945/"
+        },
+        {
+          "title": "From Narrative to Scene: Translating Life Review Interviews into 3D Virtual Reality Design Specifications for VR Reminiscence Therapy for People with Dementia",
+          "authors": "Nicholas Quentin Smith, Christopher Bull, Vasilis Vlachokyriakos",
+          "source": "arXiv",
+          "tags": [
+            "cs.HC"
+          ],
+          "summary": "Background: VR-based reminiscence therapy (VR-RT) shows promise across cognitive, psychological and identity-related outcomes for people with dementia (PwD), but repeatable methods for translating ...",
+          "url": "https://arxiv.org/abs/2612.37514v1"
+        },
+        {
+          "title": "Joint modeling of intraindividual variability in a bounded discrete neurocognitive marker and time-to-dementia onset",
+          "authors": "Renwen Luo, Brian D. M. Tom, Graciela Muniz Terrera, Richard M. A. Parker, Boo Johansson et al. (7 authors)",
+          "source": "arXiv",
+          "tags": [
+            "stat.ME"
+          ],
+          "summary": "Intraindividual variability (IIV) in longitudinal measurements is increasingly associated with time-to-event outcomes. Current methods mainly analyze IIV for continuous markers, while statistical a...",
+          "url": "https://arxiv.org/abs/2612.36927v1"
+        }
+      ]
+    },
     {
       "date": "2026-12-22",
       "papersFrom": "December 21, 2026",
