@@ -1,6 +1,124 @@
 {
-  "generated": "2026-12-23T13:30:43Z",
+  "generated": "2026-12-24T13:30:42Z",
   "days": [
+    {
+      "date": "2026-12-24",
+      "papersFrom": "December 23, 2026",
+      "total": 11,
+      "papers": [
+        {
+          "title": "ZIP-3 links endosomal recycling to ATFS-1-driven extracellular proteostasis.",
+          "authors": "Avijit Mallick, Theresa Ramalho, Levi Ali, Yunguang Du, Takao Ishidate et al. (12 authors)",
+          "source": null,
+          "tags": [
+            "Nature"
+          ],
+          "summary": "Mitochondrial dysfunction and extracellular protein aggregation occur in neurodegenerative diseases such as Alzheimer's disease",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43234970/"
+        },
+        {
+          "title": "Case-enriched rare variants in Alzheimer's disease show higher predicted regulatory impact.",
+          "authors": "Taeho Jo, Li-San Wang, Li Shen, Paul M Thompson, Yunlong Liu et al. (7 authors)",
+          "source": null,
+          "tags": [
+            "Cell reports"
+          ],
+          "summary": "Rare variants contribute to Alzheimer's disease (AD) risk, but their regulatory impact remains unresolved. Using AlphaGenome, a sequence-to-function deep learning model, we predicted regulatory eff...",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43109555/"
+        },
+        {
+          "title": "C16-ceramide exacerbates Tau pathology by interfering with Ppil2-mediated Grap2 degradation in Alzheimer's disease.",
+          "authors": "Xinhuang Lv, Tao Ye, Yunqiang Zhou, Xiaolan Liao, Zheyu Fang et al. (12 authors)",
+          "source": null,
+          "tags": [
+            "Cell reports"
+          ],
+          "summary": "Aberrant ceramide metabolism has been implicated in Alzheimer's disease (AD), but the underlying molecular mechanisms remain poorly understood. Here, we report that plasma C16-ceramide (C16) levels...",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43071538/"
+        },
+        {
+          "title": "Super-resolved spatial transcriptomics reveals early hippocampal RNA localization changes in a mouse model of Alzheimer's disease.",
+          "authors": "Yaara Karasik, Hadar Eger Ronsky, Tal Goldberg, Yeela Seri Huri, Nofar Schottlender et al. (17 authors)",
+          "source": null,
+          "tags": [
+            "Cell reports"
+          ],
+          "summary": "Cell-type-specific changes in gene expression and RNA localization are hallmarks of Alzheimer's disease (AD) and other neurodegenerative disorders, yet spatial dysregulation in early disease stages...",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43123672/"
+        },
+        {
+          "title": "CD47 checkpoint dysfunction in metabolic-associated cognitive impairment.",
+          "authors": "Jun Ju, Sheng Tao Hou",
+          "source": null,
+          "tags": [
+            "Cell reports"
+          ],
+          "summary": "CD47-SIRPα signaling forms a \"don't eat me\" checkpoint that restrains microglial synaptic pruning. In Cell Reports, Zhang et al.",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43085353/"
+        },
+        {
+          "title": "Restoring neuronal CD47 alleviates microglia dependent synaptic loss and memory decline in diet-induced obesity mice.",
+          "authors": "Xuhong Zhang, Ye Zhu, Xinyu Peng, Le Zou, Feifan Lin et al. (10 authors)",
+          "source": null,
+          "tags": [
+            "Cell reports"
+          ],
+          "summary": "Healthy synapses are protected from elimination by inhibitory \"don't-eat-me\" signals, but how these checkpoints fail during metabolic disease is unknown. Here, we demonstrate that diet-induced obes...",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43085352/"
+        },
+        {
+          "title": "CCL20/CCR6-mediated brain recruitment of gut-derived Th17 cells contribute to heart failure-associated cognitive impairment.",
+          "authors": "Lv Zhou, Zhitian Wang, Na Zhao, Yanjuan Wang, Kejun Liu et al. (10 authors)",
+          "source": null,
+          "tags": [
+            "Cell reports"
+          ],
+          "summary": "Heart failure (HF) is frequently complicated by cognitive impairment, yet the underlying mechanisms remain unclear. Here, we investigate this using a mouse model of HF, fecal microbiota transplanta...",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43165424/"
+        },
+        {
+          "title": "Reinforced hippocampus-accumbens pathway marks a shift toward cognitive decline in aging.",
+          "authors": "Aurore Ribera, Brenda Fernandes-Dias, Larissa Yugay, Emma Deneuville, Manuel Dias-Silva et al. (14 authors)",
+          "source": null,
+          "tags": [
+            "Cell reports"
+          ],
+          "summary": "Aging triggers early functional alterations in brain circuits preceding cognitive impairment, yet the underlying mechanisms remain unaddressed. Spatial navigation and memory, among the earliest aff...",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43056236/"
+        },
+        {
+          "title": "snRNA-seq of a Huntington's disease mouse model indicates cell type-specific transcriptional disease signatures and disease-relevant pathways.",
+          "authors": "Dennis Feigenbutz, Miguel da Silva Padilha, Elena Evangelia Möller, Marco Niestroj, Kerstin Voelkl et al. (10 authors)",
+          "source": null,
+          "tags": [
+            "Cell reports"
+          ],
+          "summary": "A common feature of neurodegeneration is selective vulnerability, where certain neurons succumb to disease, while others remain spared. The molecular underpinnings of these differences remain elusi...",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43071542/"
+        },
+        {
+          "title": "High-throughput screening of patient iPSC-derived neurons identifies the gut microbial metabolites that attenuate Alzheimer's disease pathology.",
+          "authors": "Dhruv Gohel, Amit Kumar Gupta, Yichen Li, Zhibing Tan, Amy C Burrows et al. (15 authors)",
+          "source": null,
+          "tags": [
+            "Cell reports"
+          ],
+          "summary": "Gut microbiota-derived metabolites influence the gut-brain axis and may impact Alzheimer's disease (AD) pathology. However, the microbial metabolites involved in this process and their functional r...",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43071539/"
+        },
+        {
+          "title": "Tau2Braak: MRI-Free Tau-PET Braak Staging via Discrete Flow Matching for Alzheimer's Disease",
+          "authors": "Saurav Dosi, Wanbin Tan, Hassan Rivaz, Gloria Chiang, Amir H. Goldan",
+          "source": "arXiv",
+          "tags": [
+            "cs.CV",
+            "cs.LG"
+          ],
+          "summary": "Most positron emission tomography (PET) studies of Alzheimer's disease report amyloid positivity, whereas Tau-PET Braak staging shows how far neurofibrillary tangles have spread. Automated Braak st...",
+          "url": "https://arxiv.org/abs/2612.38638v1"
+        }
+      ]
+    },
     {
       "date": "2026-12-23",
       "papersFrom": "December 22, 2026",
