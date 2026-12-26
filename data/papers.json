@@ -1,6 +1,33 @@
 {
-  "generated": "2026-12-25T13:30:38Z",
+  "generated": "2026-12-26T13:30:37Z",
   "days": [
+    {
+      "date": "2026-12-26",
+      "papersFrom": "December 25, 2026",
+      "total": 2,
+      "papers": [
+        {
+          "title": "Cumulative neuropsychiatric disorders in HIV: a case-control study.",
+          "authors": "Samantha Dolter, Yuan Dong, Raynell Lang, Micheal J Gill, Bohdan Savaryn et al. (7 authors)",
+          "source": null,
+          "tags": [
+            "Brain : a journal of neurology"
+          ],
+          "summary": "Despite access to antiretroviral therapy (ART), persons with HIV (PWH) develop a range of nervous system disorders. Their co-occurrence within individuals and the impact of ageing on these brain di...",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43242288/"
+        },
+        {
+          "title": "The cognitive-behavioural architecture of amyotrophic lateral sclerosis.",
+          "authors": "Francesca Palumbo, Barbara Iazzolino, Cristina Moglia, Umberto Manera, Enrico Matteoni et al. (18 authors)",
+          "source": null,
+          "tags": [
+            "Brain : a journal of neurology"
+          ],
+          "summary": "Cognitive and behavioural impairment affects a substantial proportion of patients with amyotrophic lateral sclerosis (ALS), and is currently described through the categorical Strong consensus crite...",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43242344/"
+        }
+      ]
+    },
     {
       "date": "2026-12-25",
       "papersFrom": "December 24, 2026",
