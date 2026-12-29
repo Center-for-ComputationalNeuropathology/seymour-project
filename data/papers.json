@@ -1,6 +1,23 @@
 {
-  "generated": "2026-12-28T13:30:36Z",
+  "generated": "2026-12-29T13:30:37Z",
   "days": [
+    {
+      "date": "2026-12-29",
+      "papersFrom": "December 28, 2026",
+      "total": 1,
+      "papers": [
+        {
+          "title": "Clinical Validation of a Novel Blood Test to Detect Brain Amyloid Pathology.",
+          "authors": "Suzanne E Schindler, Gil D Rabinovici, Erik Stomrud, John C Morris, Chengjie Xiong et al. (23 authors)",
+          "source": null,
+          "tags": [
+            "JAMA neurology"
+          ],
+          "summary": "A high-performing blood test for brain amyloid pathology could improve the accuracy of diagnosing symptomatic Alzheimer disease (AD).",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43245225/"
+        }
+      ]
+    },
     {
       "date": "2026-12-28",
       "papersFrom": "December 27, 2026",
