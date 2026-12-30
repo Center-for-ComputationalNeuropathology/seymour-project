@@ -1,6 +1,54 @@
 {
-  "generated": "2026-12-29T13:30:37Z",
+  "generated": "2026-12-30T13:30:37Z",
   "days": [
+    {
+      "date": "2026-12-30",
+      "papersFrom": "December 29, 2026",
+      "total": 4,
+      "papers": [
+        {
+          "title": "Intra-CSF gene therapy encoding covalently linked HEXA enzyme reverses Sandhoff disease.",
+          "authors": "Sara Marcó, Gemma Elias, Miquel Garcia, Xavier Sánchez, Carles Roca et al. (16 authors)",
+          "source": null,
+          "tags": [
+            "Brain : a journal of neurology"
+          ],
+          "summary": "GM2 gangliosidoses, Sandhoff (SD) and Tay-Sachs (TSD) diseases, are devastating neurodegenerative lysosomal storage disorders due to lack of the β-Hexosaminidase A (HEXA), an αβ heterodimeric enzym...",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43251692/"
+        },
+        {
+          "title": "Clinical Validation of a Novel Blood Test to Detect Brain Amyloid Pathology.",
+          "authors": "Suzanne E Schindler, Gil D Rabinovici, Erik Stomrud, John C Morris, Chengjie Xiong et al. (23 authors)",
+          "source": null,
+          "tags": [
+            "JAMA neurology"
+          ],
+          "summary": "A high-performing blood test for brain amyloid pathology could improve the accuracy of diagnosing symptomatic Alzheimer disease (AD).",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43245225/"
+        },
+        {
+          "title": "Neurodegenerative Medication Recommendation via Knowledge-Guided Stepwise Optimization",
+          "authors": "Yiyang Chen, Siyuan Du, Yanfeng Wang, Ya Zhang, Jiangchao Yao",
+          "source": "arXiv",
+          "tags": [
+            "cs.AI"
+          ],
+          "summary": "Adapting medication regimens to the evolving needs of patients with neurodegenerative diseases remains challenging. Existing approaches primarily predict medication combinations, while the integrat...",
+          "url": "https://arxiv.org/abs/2612.46991v1"
+        },
+        {
+          "title": "ST-BiT: Spatio-Temporal Bipartite Transformer Network for Interaction-Preserving EEG-Based Dementia Subtyping",
+          "authors": "Siddhant Ujjain, Vaibhav Kagathara, Pooja Singh, Tapan Gandhi, Sandeep Kumar",
+          "source": "arXiv",
+          "tags": [
+            "cs.AI",
+            "cs.LG"
+          ],
+          "summary": "EEG-based dementia classification often degrades under clinically realistic subject-wise evaluation due to non-stationarity and large inter-subject variability. A key modeling limitation is relatio...",
+          "url": "https://arxiv.org/abs/2612.46307v1"
+        }
+      ]
+    },
     {
       "date": "2026-12-29",
       "papersFrom": "December 28, 2026",
