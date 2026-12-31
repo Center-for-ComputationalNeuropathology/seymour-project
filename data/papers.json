@@ -1,6 +1,43 @@
 {
-  "generated": "2026-12-30T13:30:37Z",
+  "generated": "2026-12-31T13:30:37Z",
   "days": [
+    {
+      "date": "2026-12-31",
+      "papersFrom": "December 30, 2026",
+      "total": 3,
+      "papers": [
+        {
+          "title": "Intra-CSF gene therapy encoding covalently linked HEXA enzyme reverses Sandhoff disease.",
+          "authors": "Sara Marcó, Gemma Elias, Miquel Garcia, Xavier Sánchez, Carles Roca et al. (16 authors)",
+          "source": null,
+          "tags": [
+            "Brain : a journal of neurology"
+          ],
+          "summary": "GM2 gangliosidoses, Sandhoff (SD) and Tay-Sachs (TSD) diseases, are devastating neurodegenerative lysosomal storage disorders due to lack of the β-Hexosaminidase A (HEXA), an αβ heterodimeric enzym...",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43251692/"
+        },
+        {
+          "title": "A multi-tissue genomic resource for amyotrophic lateral sclerosis.",
+          "authors": "Jack Humphrey, Ali Oku, Marta Byrska-Bishop, Anna O Basile, Uday S Evani et al. (39 authors)",
+          "source": null,
+          "tags": [
+            "Cell"
+          ],
+          "summary": "Amyotrophic lateral sclerosis (ALS) is a progressively fatal neurodegenerative disease with substantial genetic and clinical heterogeneity that impedes therapeutic development. Large-scale multi-ti...",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43258555/"
+        },
+        {
+          "title": "PRISM: A Progressive Disentanglement Framework for Robust Subgraph Learning in Alzheimer's Disease Diagnosis",
+          "authors": "Xuhui Song, Ziwei Qin, Deqing Huang, Na Qin, Jun Li",
+          "source": "arXiv",
+          "tags": [
+            "cs.CV"
+          ],
+          "summary": "Structural magnetic resonance imaging plays a pivotal role in Alzheimer's disease diagnosis, yet its automated analysis faces a critical challenge: the performance of mainstream convolutional neura...",
+          "url": "https://arxiv.org/abs/2612.47923v1"
+        }
+      ]
+    },
     {
       "date": "2026-12-30",
       "papersFrom": "December 29, 2026",
