@@ -1,6 +1,73 @@
 {
-  "generated": "2027-01-01T13:30:39Z",
+  "generated": "2027-01-02T13:30:39Z",
   "days": [
+    {
+      "date": "2027-01-02",
+      "papersFrom": "January 01, 2027",
+      "total": 6,
+      "papers": [
+        {
+          "title": "Advances and challenges in dementia research and care in 2026.",
+          "authors": "Susan M Landau",
+          "source": null,
+          "tags": [
+            "The Lancet. Neurology"
+          ],
+          "summary": "",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43198563/"
+        },
+        {
+          "title": "A unifying mechanism for synaptic amyloid β toxicity: β Adrenergic potentiation of the Ca",
+          "authors": "Peter Bartels, Sarah L S Rougé, James D Scripter, Zhuoer Zeng, Mayra I Torres-Flores et al. (22 authors)",
+          "source": null,
+          "tags": [
+            "Science advances"
+          ],
+          "summary": "Amyloid-β (Aβ) peptides trigger Alzheimer's disease (AD), but how has remained elusive. Aβ stimulates the β",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43265485/"
+        },
+        {
+          "title": "Alzheimer's disease prevention: planning for success.",
+          "authors": "John Hardy, Dennis Selkoe",
+          "source": null,
+          "tags": [
+            "The Lancet. Neurology"
+          ],
+          "summary": "",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43198560/"
+        },
+        {
+          "title": "Safety, tolerability, and efficacy of bepranemab in people living with prodromal-to-mild Alzheimer's disease: a randomised, double-blind, placebo-controlled, phase 2 trial.",
+          "authors": "Matthew E Barton, William Byrnes, Bart van den Steen, Hans van Tricht, Irene Rebollo Mesa et al. (13 authors)",
+          "source": null,
+          "tags": [
+            "The Lancet. Neurology"
+          ],
+          "summary": "Tau aggregation is a defining feature of the pathophysiology of Alzheimer's disease and an appealing therapeutic target, yet tau-directed antibodies tested to date-primarily targeting N-terminal ep...",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43008775/"
+        },
+        {
+          "title": "Toxic TDP-43 protein rewrites the Alzheimer's script.",
+          "authors": "Ana Rita Agra Almeida Quadros, Clotilde Lagier-Tourenne",
+          "source": null,
+          "tags": [
+            "Nature"
+          ],
+          "summary": "",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43235016/"
+        },
+        {
+          "title": "Individual-level variable selection with false discovery rate control for genetic studies under continuous heterogeneity.",
+          "authors": "Julie Fangran Wang, Rachel Yu, Jacob Edelson, Junyoung Park, Yann Le Guen et al. (11 authors)",
+          "source": null,
+          "tags": [
+            "Science advances"
+          ],
+          "summary": "Genetic effects on complex traits often vary continuously across individuals, but existing methods characterize this heterogeneity only as population averages. Here, we introduce PFstatistics, a fr...",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43265470/"
+        }
+      ]
+    },
     {
       "date": "2027-01-01",
       "papersFrom": "December 31, 2026",
